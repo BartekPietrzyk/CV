@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bartłomiej Pietrzyk - Junior Python Developer</title>
+    <style>
+        /* RESET I PODSTAWOWE STYLENIE */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        /* NAGŁÓWEK */
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #007BFF;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #1a1a1a;
+            margin-bottom: 5px;
+            font-size: 2.5em;
+        }
+
+        header h2 {
+            color: #007BFF;
+            font-weight: 300;
+            margin-top: 0;
+            font-size: 1.3em;
+        }
+
+        .contact-info a {
+            color: #007BFF;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+
+        .contact-info a:hover {
+            color: #0056b3;
+        }
+
+        /* SEKCJE */
+        section {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #ccc;
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        section h3 {
+            color: #1a1a1a;
+            border-left: 4px solid #007BFF;
+            padding-left: 10px;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        /* PROFIL ZAWODOWY */
+        .profile p {
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        /* UMIEJĘTNOŚCI */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skill-category {
+            flex: 1 1 200px; /* Elastyczna szerokość */
+            padding: 15px;
+            background-color: #e9eff4;
+            border-radius: 5px;
+        }
+
+        .skill-category h4 {
+            color: #007BFF;
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .skill-category ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .skill-category li {
+            padding: 3px 0;
+        }
+
+        /* PROJEKTY */
+        .project-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: #fcfcfc;
+        }
+
+        .project-item h4 {
+            margin-top: 0;
+            color: #007BFF;
+        }
+
+        .project-item span.tech {
+            display: inline-block;
+            background-color: #007BFF;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 0.85em;
+            margin-right: 8px;
+            margin-bottom: 10px;
+        }
+        
+        /* DOŚWIADCZENIE */
+        .experience-item {
+            margin-bottom: 15px;
+        }
+        
+        .experience-item h4 {
+            color: #1a1a1a;
+            margin-bottom: 5px;
+        }
+
+        .experience-item p {
+            margin: 0;
+            font-size: 0.95em;
+        }
+        
+        .experience-item ul {
+            margin-top: 5px;
+            padding-left: 20px;
+            list-style: disc;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .container {
+                margin: 20px;
+                padding: 15px;
+            }
+            .skills-grid {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <h1>Bartłomiej Pietrzyk</h1>
+            <h2>Junior Python Developer | Analityczne Rozwiązywanie Problemów</h2>
+            <div class="contact-info">
+                <a href="tel:503362237">503 362 237</a> |
+                <a href="mailto:bpietrzyk632@gmail.com">bpietrzyk632@gmail.com</a> |
+                <a href="https://github.com/BartekPietrzyk" target="_blank">GitHub</a> |
+                <a href="https://www.linkedin.com/in/bartek-pietrzyk-37776b358/" target="_blank">LinkedIn</a>
+            </div>
+        </header>
+
+        <section class="profile">
+            <h3>Profil Zawodowy</h3>
+            <p>
+                Emerytowany żołnierz wojsk specjalnych, obecnie programista z solidnymi podstawami w 
+                <strong>Pythonie</strong> i <strong>Django</strong>. Pragnę rozpocząć karierę jako 
+                <strong>Junior Python Developer</strong>, wykorzystując unikalne kompetencje zdobyte podczas 17 lat służby: 
+                <strong>dyscyplinę, analityczne myślenie, zarządzanie projektami i pracę pod presją</strong>. Uczestnik intensywnego kursu Python Developer, nastawiony na tworzenie praktycznych aplikacji webowych i analizę danych.
+            </p>
+        </section>
+
+        <section class="skills">
+            <h3>Umiejętności Techniczne</h3>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Języki Programowania</h4>
+                    <ul>
+                        <li><strong>Python (OOP)</strong></li>
+                        <li>SQL</li>
+                        <li>HTML5, CSS3</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Frameworki & Biblioteki</h4>
+                    <ul>
+                        <li><strong>Django</strong> (MTV/MVT)</li>
+                        <li>Flask (podstawy)</li>
+                        <li>Pandas, NumPy</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Narzędzia & DevOps</h4>
+                    <ul>
+                        <li>Git, GitHub</li>
+                        <li>Docker (podstawy)</li>
+                        <li>VS Code, PyCharm</li>
+                        <li>REST API</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Bazy Danych & OS</h4>
+                    <ul>
+                        <li>PostgreSQL, SQLite</li>
+                        <li>Linux (Ubuntu)</li>
+                        <li>Analiza Danych (podstawy)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects">
+            <h3>Projekty (Portfolio)</h3>
+
+            <div class="project-item">
+                <h4>System Rezerwacji Kinowych</h4>
+                <span class="tech">Django</span>
+                <span class="tech">PostgreSQL/SQLite</span>
+                <span class="tech">HTML/CSS</span>
+                <p>
+                    Kompleksowa aplikacja webowa typu full-stack zarządzająca filmami, seansami, użytkownikami i procesem rezerwacji biletów. Zaimplementowano model MTV oraz interakcje z bazą danych.
+                </p>
+                <p><a href="https://github.com/BartekPietrzyk/cinema-reservation" target="_blank">Zobacz Kod na GitHub</a></p>
+            </div>
+
+            <div class="project-item">
+                <h4>Klasy Vector i Dictionary (OOP)</h4>
+                <span class="tech">Python</span>
+                <span class="tech">OOP</span>
+                <p>
+                    Praktyczna implementacja zasad Programowania Obiektowego (OOP) poprzez tworzenie klas odwzorowujących struktury danych i operacje matematyczne (np. dodawanie, obrót wektorów, własne dunder methods).
+                </p>
+            </div>
+            
+            <div class="project-item">
+                <h4>Asystent Głosowy "JAN" (Hobby)</h4>
+                <span class="tech">Python</span>
+                <span class="tech">AI / Speech Recognition</span>
+                <p>
+                    Osobisty projekt mający na celu stworzenie prostego asystenta głosowego, uczący się integracji Pythona z bibliotekami do rozpoznawania mowy i automatyzacji.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="experience">
+            <h3>Doświadczenie Zawodowe (Kluczowe Kompetencje)</h3>
+            <div class="experience-item">
+                <h4>Jednostka Wojskowa 2305, Warszawa</h4>
+                <p>Szef Wydziału Technicznego, Szef Sekcji, Młodszy Oficer-Specjalista (2006 – 2023)</p>
+                <ul>
+                    <li><strong>Zarządzanie Projektami Technicznymi:</strong> Kierowanie zespołami technicznymi i nadzór nad realizacją krytycznych wdrożeń i logistyki operacyjnej.</li>
+                    <li><strong>Analityczne Rozwiązywanie Problemów:</strong> Opracowywanie i wdrażanie niestandardowych rozwiązań technicznych w środowisku wysokiego ryzyka i presji czasu.</li>
+                    <li><strong>Liderstwo i Dyscyplina:</strong> Skuteczne zarządzanie zasobami ludzkimi i technicznymi, utrzymanie systemów i bezpieczeństwa (Poświadczenie NATO SECRET).</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="education">
+            <h3>Edukacja i Kursy</h3>
+            <div class="experience-item">
+                <h4>Python Developer - Mate Academy (2025, w trakcie)</h4>
+                <p>Intensywny kurs programowania, koncentracja na full-stack (Python, Django) oraz bazach danych.</p>
+            </div>
+            <div class="experience-item">
+                <h4>Magister Inżynier Mechatroniki - Wojskowa Akademia Techniczna (2001–2006)</h4>
+                <p>Specjalizacja: Uzbrojenie klasyczne wojsk lądowych.</p>
+            </div>
+            <div class="experience-item">
+                <h4>Wybrane Certyfikaty</h4>
+                <ul>
+                    <li>Poświadczenie Bezpieczeństwa (NATO SECRET, SECRET UE).</li>
+                    <li>SERE poziom B (Odporność Psychiczna i Przetrwanie).</li>
+                </ul>
+            </div>
+        </section>
+        
+        <footer>
+            <p style="text-align: center; font-size: 0.8em; color: #777; margin-top: 30px;">
+                © Bartłomiej Pietrzyk - Portfolio Junior Python Developer
+            </p>
+        </footer>
+
+    </div>
+</body>
+</html>
